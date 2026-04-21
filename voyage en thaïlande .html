@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flyer Thaïlande - Cyril au Pays du Sourire ✨</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #f8fafc; scroll-behavior: smooth; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=1600&q=80');
+            background-color: #334155;
+            background-size: cover;
+            background-position: center;
+            min-height: 600px;
+            position: relative;
+        }
+
+        .price-tag {
+            background: #facc15;
+            color: #0f172a;
+            padding: 1.25rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4);
+            transform: rotate(3deg);
+            border: 4px solid white;
+            z-index: 50;
+        }
+
+        .loading-spinner {
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top: 3px solid #fbbf24;
+            width: 24px; height: 24px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        
+        #aiContent ul { list-style-type: disc; padding-left: 1.5rem; color: #1e293b; margin-top: 0.5rem; margin-bottom: 1rem; }
+        #aiContent li { margin-bottom: 0.25rem; }
+        
+        .img-thumb-hero {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid white;
+            background: #e2e8f0;
+        }
+
+        .step-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 2rem;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            background: #e2e8f0;
+        }
+    </style>
+</head>
+<body class="py-4 px-2 flex flex-col items-center">
+
+    <!-- Container Principal -->
+    <div class="max-w-5xl w-full bg-white shadow-2xl rounded-[2.5rem] overflow-hidden mb-12 border border-gray-100">
+        
+        <!-- Section d'Entête (Hero) -->
+        <div class="hero-section relative flex flex-col justify-end items-center text-center p-6 pb-20">
+            <!-- Date Badge -->
+            <div class="absolute top-6 left-6 bg-black/40 backdrop-blur-lg px-6 py-2 rounded-full text-white text-xs font-bold uppercase tracking-widest border border-white/20 z-10">
+                01 — 21 Septembre 2026
+            </div>
+            
+            <!-- Price Badge -->
+            <div class="absolute top-6 right-6 price-tag z-10">
+                <p class="text-[10px] font-black uppercase tracking-widest opacity-90">Édition Limitée : 8 pers.</p>
+                <p class="text-3xl md:text-5xl font-black text-slate-900">2 890€</p>
+                <p class="text-[10px] font-bold uppercase text-center">Zéro frais caché</p>
+            </div>
+
+            <div class="max-w-3xl z-10">
+                <h2 class="text-white text-2xl md:text-3xl italic font-serif mb-2 drop-shadow-lg">Une immersion confidentielle</h2>
+                <h1 class="text-white text-5xl md:text-7xl font-black uppercase leading-none tracking-tighter drop-shadow-2xl">
+                    Du Nord au Sud<br>
+                    <span class="text-yellow-400">en petit comité</span>
+                </h1>
+            </div>
+            
+            <!-- Points Forts -->
+            <div class="mt-8 flex flex-wrap justify-center gap-4 z-10">
+                <div class="bg-black/50 backdrop-blur-md pl-1 pr-6 py-1 rounded-full border border-white/20 text-white flex items-center gap-4">
+                    <img src="https://images.unsplash.com/photo-1528181304800-2f140819898f?auto=format&fit=crop&w=120&q=80" alt="Temple" class="img-thumb-hero">
+                    <div class="text-left">
+                        <span class="block text-yellow-400 text-lg font-black">21 Jours</span>
+                        <span class="block text-[9px] font-bold uppercase tracking-wider">Seulement 8 places</span>
+                    </div>
+                </div>
+                <div class="bg-black/50 backdrop-blur-md pl-1 pr-6 py-1 rounded-full border border-white/20 text-white flex items-center gap-4">
+                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109c0f2?auto=format&fit=crop&w=120&q=80" alt="Avion" class="img-thumb-hero">
+                    <div class="text-left">
+                        <span class="block text-yellow-400 text-xl font-black">Vols Inclus</span>
+                        <span class="block text-[9px] font-bold uppercase tracking-wider">Depuis Paris</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section "Ultra Tout Inclus" -->
+        <div class="bg-yellow-400 p-5 text-center shadow-inner">
+            <p class="text-slate-900 font-black text-xl uppercase tracking-tighter">
+                ✨ Formule Confidentielle Ultra Tout Inclus ✨
+            </p>
+            <p class="text-slate-800 font-bold text-sm mt-1">
+                Groupe limité à 8 personnes • Vols • Hôtels • Repas • Excursions Privées
+            </p>
+        </div>
+
+        <!-- Corps du Flyer -->
+        <div class="p-6 md:p-10 grid lg:grid-cols-3 gap-10">
+            
+            <div class="lg:col-span-2">
+                <h3 class="text-3xl font-black text-slate-900 mb-10 flex items-center gap-4">
+                    <span class="w-2 h-8 bg-yellow-400 rounded-full"></span>
+                    Le Programme d'Excellence
+                </h3>
+                
+                <div class="space-y-12">
+                    <!-- Etape 1 -->
+                    <div class="flex flex-col md:flex-row gap-8 items-start">
+                        <img src="https://images.unsplash.com/photo-1583248352195-d3a8e766edf2?auto=format&fit=crop&w=400&q=80" alt="Bangkok Wat Arun" class="step-img">
+                        <div>
+                            <div class="bg-yellow-100 text-yellow-700 font-bold px-4 py-1 rounded-full text-[10px] inline-block mb-3 uppercase italic">Etape 01 — Bangkok</div>
+                            <h4 class="font-black text-2xl text-slate-900 mb-2">La Cité des Anges</h4>
+                            <p class="text-slate-600 text-sm leading-relaxed">Découvrez la vie locale loin des foules lors d'une <strong>balade sur les klongs</strong> et au célèbre <strong>marché au train</strong>. Vos dîners gastronomiques en bord de fleuve sont inclus.</p>
+                        </div>
+                    </div>
+
+                    <!-- Etape 2 -->
+                    <div class="flex flex-col md:flex-row gap-8 items-start">
+                        <img src="https://images.unsplash.com/photo-1542382257-80da9fb9f5abc?auto=format&fit=crop&w=400&q=80" alt="Éléphants" class="step-img">
+                        <div>
+                            <div class="bg-yellow-100 text-yellow-700 font-bold px-4 py-1 rounded-full text-[10px] inline-block mb-3 uppercase italic">Etape 02 — Le Nord</div>
+                            <h4 class="font-black text-2xl text-slate-900 mb-2">Jungle & Traditions</h4>
+                            <p class="text-slate-600 text-sm leading-relaxed">Vivez l'expérience du <strong>train de nuit</strong> vers Chiang Maï. <strong>5 nuits dans le Nord</strong> pour une immersion totale : sanctuaire d'éléphants éthique et nuits en éco-lodges.</p>
+                        </div>
+                    </div>
+
+                    <!-- Etape 3 -->
+                    <div class="flex flex-col md:flex-row gap-8 items-start">
+                        <img src="https://images.unsplash.com/photo-1516815231560-8f41ec531527?auto=format&fit=crop&w=400&q=80" alt="Plage" class="step-img">
+                        <div>
+                            <div class="bg-yellow-100 text-yellow-700 font-bold px-4 py-1 rounded-full text-[10px] inline-block mb-3 uppercase italic">Etape 03 — Le Sud</div>
+                            <h4 class="font-black text-2xl text-slate-900 mb-2">Paradis Tropical</h4>
+                            <p class="text-slate-600 text-sm leading-relaxed">Finissez en apothéose sur les plages de sable blanc. Excursions en <strong>bateau privé</strong> pour le groupe, snorkeling et plateaux de fruits de mer face au lagon.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne Contact -->
+            <div class="flex flex-col gap-6">
+                <div class="bg-slate-900 rounded-[2.5rem] p-8 text-white shadow-xl h-full flex flex-col justify-between border border-slate-800">
+                    <div>
+                        <h3 class="text-2xl font-black mb-8 leading-tight italic">"Tout est organisé. Oubliez votre portefeuille."</h3>
+                        <p class="text-slate-400 mb-10 text-sm leading-relaxed">
+                            Après de <strong>nombreux voyages passionnés</strong> à travers ce pays, j'ai conçu ce séjour pour seulement 8 voyageurs. Zéro stress, juste l'émotion pure.
+                        </p>
+                        
+                        <div class="space-y-8 pt-8 border-t border-white/10">
+                            <div class="flex items-center gap-5">
+                                <span class="text-2xl">📞</span>
+                                <div>
+                                    <p class="text-[9px] uppercase tracking-widest text-slate-500 font-bold mb-1">Téléphone</p>
+                                    <p class="font-bold text-xl">06 34 99 23 11</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-5">
+                                <span class="text-2xl">✉️</span>
+                                <div>
+                                    <p class="text-[9px] uppercase tracking-widest text-slate-500 font-bold mb-1">Email</p>
+                                    <p class="font-bold text-sm break-all">cyrilaupaysdusourire@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="w-full mt-12 bg-yellow-400 hover:bg-yellow-300 text-slate-900 font-black py-5 rounded-2xl uppercase text-lg transition-all shadow-lg active:scale-95">
+                        Réserver mon voyage
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Assistant IA Avancé -->
+        <div id="ai-assistant" class="bg-slate-50 p-6 md:p-10 border-t border-gray-100">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+                <div class="text-center md:text-left">
+                    <h3 class="text-2xl font-black text-slate-900 flex items-center justify-center md:justify-start gap-2">
+                        Assistant Cyril IA <span class="text-yellow-500">✨</span>
+                    </h3>
+                    <p class="text-slate-500 text-sm italic">Posez vos questions sur ce séjour exclusif de 21 jours !</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-2">
+                    <button onclick="askAI('itineraire')" class="bg-white border border-gray-200 px-4 py-2 rounded-xl text-[10px] font-bold transition-all shadow-sm hover:border-yellow-400">🗓️ Inclusions</button>
+                    <button onclick="askAI('8personnes')" class="bg-yellow-100 border border-yellow-200 px-4 py-2 rounded-xl text-[10px] font-bold transition-all shadow-sm hover:border-yellow-400">💎 Pourquoi 8 pers ?</button>
+                    <button onclick="askAI('meteo')" class="bg-blue-50 border border-blue-100 px-4 py-2 rounded-xl text-[10px] font-bold transition-all shadow-sm hover:border-blue-400">⛅ Météo Sept.</button>
+                    <button onclick="askAI('traduction')" class="bg-purple-50 border border-purple-200 px-4 py-2 rounded-xl text-[10px] font-bold transition-all shadow-sm hover:border-purple-400 text-purple-800">✨ Traducteur</button>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-4 gap-6">
+                <div class="lg:col-span-1 space-y-4">
+                    <textarea id="userInterests" placeholder="Écrivez-moi ici..." class="w-full h-36 bg-white border border-gray-200 rounded-2xl p-4 text-sm focus:ring-2 focus:ring-yellow-400 outline-none transition-all shadow-inner"></textarea>
+                    <button onclick="askAI('custom')" id="submitBtn" class="w-full bg-slate-900 text-white font-bold py-4 rounded-2xl uppercase text-xs hover:bg-slate-800 transition-all shadow-lg">Interroger l'IA</button>
+                </div>
+                <div class="lg:col-span-3 bg-white rounded-3xl p-6 md:p-8 border border-gray-100 shadow-sm min-h-[300px] relative overflow-hidden">
+                    <div id="loading" class="hidden absolute inset-0 bg-white/95 backdrop-blur-sm z-20 flex flex-col items-center justify-center">
+                        <div class="loading-spinner mb-4"></div>
+                        <p class="text-slate-900 text-sm font-bold">Cyril IA réfléchit...</p>
+                    </div>
+                    <div id="aiContent" class="text-slate-800 text-sm md:text-base leading-relaxed space-y-4">
+                        <p class="text-center mt-20 italic text-slate-400">Posez vos questions sur la formule de voyage ici.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-slate-400 text-[10px] mb-10 text-center uppercase tracking-widest font-bold">&copy; 2026 Cyril au Pays du Sourire — Ultra Tout Compris Thaïlande</footer>
+
+    <script>
+        const apiKey = ""; // L'environnement fournit la clé automatiquement
+        const model = "gemini-2.5-flash-preview-09-2025"; 
+
+        async function askAI(type) {
+            const interests = document.getElementById('userInterests').value;
+            const contentDiv = document.getElementById('aiContent');
+            const loading = document.getElementById('loading');
+
+            let prompt = "";
+            if (type === 'itineraire') prompt = "Détaille ce qui est inclus dans le voyage (vols, hôtels, repas, excursions privées comme le train de nuit ou le marché de Maeklong). Sois rassurant.";
+            else if (type === '8personnes') prompt = "Explique en tant qu'expert pourquoi voyager à seulement 8 personnes est un avantage immense en Thaïlande (minivan privé, accès aux petits restaurants, cohésion du groupe, flexibilité). Sois convaincant.";
+            else if (type === 'meteo') prompt = "Explique la météo en Thaïlande en septembre. Donne des conseils positifs.";
+            else if (type === 'traduction') {
+                if (!interests) { contentDiv.innerHTML = "<p class='text-center mt-20 italic'>Quelle phrase voulez-vous traduire en thaï ?</p>"; return; }
+                prompt = `Traduis ceci en thaï : "${interests}". Donne l'écriture thaïe et la prononciation phonétique claire.`;
+            }
+            else {
+                if (!interests) { contentDiv.innerHTML = "<p class='text-center mt-20 italic'>Dites-moi tout !</p>"; return; }
+                prompt = `Réponds à l'utilisateur : "${interests}". Cadre ta réponse sur le voyage exclusif de 21 jours (8 pers max, 2890€). Mentionne l'expertise de Cyril.`;
+            }
+
+            loading.classList.remove('hidden');
+            try {
+                const responseText = await callGemini(prompt);
+                contentDiv.innerHTML = formatAIResponse(responseText);
+            } catch (error) {
+                contentDiv.innerHTML = `<div class='text-red-500 p-6 font-bold text-center bg-red-50 rounded-xl'>⚠️ Cyril IA indisponible. Vérifiez votre connexion.</div>`;
+            } finally {
+                loading.classList.add('hidden');
+            }
+        }
+
+        async function callGemini(userPrompt) {
+            const systemPrompt = "Tu es Cyril, expert passionné de la Thaïlande. Tu tutoies tes clients. Tu vends un voyage de 21 jours CONFIDENTIEL (8 personnes max) pour 2890€ tout inclus. Ton ton est expert, chaleureux et enthousiaste. Réponds toujours en Français.";
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+            
+            const response = await fetch(url, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    contents: [{ parts: [{ text: userPrompt }] }],
+                    systemInstruction: { parts: [{ text: systemPrompt }] }
+                })
+            });
+
+            if (!response.ok) throw new Error(response.statusText);
+            const data = await response.json();
+            return data.candidates[0].content.parts[0].text;
+        }
+
+        function formatAIResponse(text) {
+            return text
+                .replace(/\*\*(.*?)\*\*/g, '<strong class="text-slate-900 font-black">$1</strong>')
+                .replace(/^- (.*)/gm, '<li class="ml-4 list-disc mb-1">$1</li>')
+                .replace(/\n/g, '<br>');
+        }
+    </script>
+</body>
+</html>
